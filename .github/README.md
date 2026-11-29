@@ -6,7 +6,7 @@ Availability monitoring for the Spoken Letter website and audio worker.
 
 Upptime tracks the website’s health endpoint and the audio worker that mixes recordings. The status page shows uptime and response times for both.
 
-<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="360" /></a>
+<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="100%" /></a>
 
 ## Status
 
